@@ -1,0 +1,38 @@
+/* src/App.css */
+.App {
+  font-family: Arial, sans-serif;
+  padding: 12px;
+}
+.video-wrapper {
+  position: relative;
+  width: 640px;
+  max-width: 100%;
+}
+.video, .overlay {
+  display: block;
+  width: 100%;
+}
+video {
+  border-radius: 6px;
+  transform: scaleX(-1); /* mirror so webcam feels natural; remove if you don't want that */
+}
+.overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  transform: scaleX(-1); /* match video mirror */
+}
+.controls {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.status {
+  margin-top: 12px;
+}
+button {
+  padding: 6px 10px;
+  cursor: pointer;
+}
